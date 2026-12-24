@@ -1,0 +1,7 @@
+# Optional dependencies for coordinate I/O, OpenSlide and rendering.
+h5py>=3.8
+openslide-python>=1.4
+openslide-bin>=4.0
+Pillow>=10
+matplotlib>=3.7
+scipy>=1.10

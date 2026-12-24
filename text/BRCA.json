@@ -1,0 +1,44 @@
+{
+  "class_names": [
+    "IDC",
+    "ILC"
+  ],
+  "tissue": {
+    "diagnostic_prompts_by_class": [
+      [
+        "Tumor-rich tissue contains irregular tubules and cohesive nests with variable luminal formation embedded in reactive collagenous stroma.",
+        "Invasive carcinoma grows as solid, trabecular, or nested epithelial aggregates with irregular borders, stromal desmoplasia, and focal gland formation.",
+        "Poorly differentiated invasive carcinoma forms cohesive solid sheets and irregular nests with infiltrative borders, dense tumor cellularity, and sparse luminal differentiation."
+      ],
+      [
+        "Classic lobular carcinoma forms slender single-file cords and scattered individual cells weaving between collagen bundles and adipocytes with subtle stromal expansion.",
+        "Alveolar or solid lobular carcinoma forms rounded tumor clusters or broad solid fields, with peripheral discohesive cells extending as single cells and linear cords.",
+        "Pleomorphic lobular carcinoma shows an infiltrative single-cell, corded, or targetoid pattern with greater cytologic atypia and persistent discohesive epithelial arrangement."
+      ]
+    ],
+    "nondiagnostic_prompts": [
+      "Terminal duct lobular units contain rounded acini and small ducts with regular contours, organized epithelial layers, and delicate intralobular stroma.",
+      "Benign ducts, cysts, vessels, adipose tissue, and collagen bundles retain orderly architecture with smooth contours and preserved tissue organization.",
+      "Inflammation, scar-like fibrosis, hemorrhage, fat necrosis, or acellular necrotic material is present as the dominant visible tissue component."
+    ]
+  },
+  "cellular": {
+    "diagnostic_prompts_by_class": [
+      [
+        "Cohesive malignant epithelial cells line irregular tubules or form compact nests, with enlarged atypical nuclei and variable amounts of eosinophilic cytoplasm.",
+        "Low- to intermediate-grade malignant epithelial cells form compact cohesive groups around small irregular lumina, with enlarged mildly pleomorphic nuclei and persistent cell-to-cell adhesion.",
+        "High-grade tumor cells show marked nuclear pleomorphism, coarse chromatin, conspicuous nucleoli, or mitotic figures within cohesive epithelial groups."
+      ],
+      [
+        "Small discohesive epithelial cells have scant cytoplasm, round to oval nuclei, fine chromatin, and inconspicuous nucleoli in linear single-cell arrangements.",
+        "Some lobular carcinoma cells contain intracytoplasmic mucin vacuoles or signet-ring-like forms among otherwise discohesive cells.",
+        "Pleomorphic lobular tumor cells have enlarged irregular nuclei and more abundant cytoplasm while remaining isolated or loosely associated in discohesive arrangements."
+      ]
+    ],
+    "nondiagnostic_prompts": [
+      "Benign luminal and myoepithelial cells have small uniform nuclei, preserved polarity, and smooth arrangement around regular ductal or acinar lumina.",
+      "Fibroblasts, adipocytes, endothelial cells, lymphocytes, plasma cells, and histiocytes appear as the dominant benign cellular components.",
+      "Erythrocytes, fibrin, necrotic debris, crushed cells, or staining artifact predominate in the field."
+    ]
+  }
+}

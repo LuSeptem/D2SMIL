@@ -1,0 +1,44 @@
+{
+  "class_names": [
+    "LUAD",
+    "LUSC"
+  ],
+  "tissue": {
+    "diagnostic_prompts_by_class": [
+      [
+        "Acinar or complex glandular adenocarcinoma forms irregular rounded or angulated glands, fused glandular spaces, or cribriform structures lined by atypical cuboidal to columnar epithelial cells within fibrotic stroma.",
+        "Lepidic-pattern adenocarcinoma shows atypical epithelial cells spreading along preserved alveolar septa, while papillary areas form epithelial projections supported by true fibrovascular cores.",
+        "Micropapillary adenocarcinoma forms small epithelial tufts lacking fibrovascular cores within alveolar or glandular spaces, while solid-predominant regions form confluent epithelial sheets with limited glandular differentiation."
+      ],
+      [
+        "Keratinizing tumor islands contain stratified squamous maturation, keratin pearls, or dense eosinophilic keratin debris surrounded by invasive epithelial cells.",
+        "Nonkeratinizing squamous carcinoma forms broad cohesive sheets and sharply outlined invasive nests with stratified or pavement-like epithelial organization and limited overt keratin formation.",
+        "Basaloid squamous carcinoma forms compact sharply circumscribed lobules with peripheral palisading and repetitive nested architecture, sometimes merging with conventional squamous tumor regions."
+      ]
+    ],
+    "nondiagnostic_prompts": [
+      "Benign alveolated lung contains thin septa and open airspaces lined by bland pneumocytes with delicate capillaries.",
+      "A benign bronchus may contain ciliated respiratory epithelium, smooth muscle, cartilage plates, and submucosal glands, whereas a bronchiole shows a small airway lined by ciliated or cuboidal epithelium with surrounding smooth muscle.",
+      "Organizing inflammation, edema, hemorrhage, fibrinous exudate, or acellular necrotic material is present as the dominant visible tissue component."
+    ]
+  },
+  "cellular": {
+    "diagnostic_prompts_by_class": [
+      [
+        "Atypical cuboidal to columnar epithelial cells show enlarged oval nuclei, visible nucleoli, and variable mucinous, amphophilic, or eosinophilic cytoplasm.",
+        "Adenocarcinoma cells show cohesive glandular differentiation with apically polarized cytoplasm, irregular nuclear orientation, and focal intracytoplasmic mucin vacuoles.",
+        "Poorly differentiated adenocarcinoma cells form cohesive solid groups with nuclear atypia and focal cytoplasmic mucin vacuoles."
+      ],
+      [
+        "Polygonal malignant cells have dense eosinophilic cytoplasm, distinct cell borders, irregular nuclei, and visible intercellular bridges or individual cell keratinization.",
+        "Nonkeratinizing squamous tumor cells are polygonal with dense cytoplasm, crisp cell borders, hyperchromatic or pleomorphic nuclei, and strong cell-to-cell cohesion in compact groups.",
+        "Basaloid tumor cells have scant cytoplasm and hyperchromatic nuclei in compact cohesive groups, sometimes adjacent to more overt squamous differentiation."
+      ]
+    ],
+    "nondiagnostic_prompts": [
+      "Flattened pneumocytes, ciliated respiratory cells, endothelial cells, fibroblasts, and alveolar macrophages have small bland nuclei and orderly distribution.",
+      "Mature lymphocytes, histiocytes, plasma cells, erythrocytes, or reactive stromal cells predominate as benign inflammatory, blood, or stromal cellular components.",
+      "Degenerated cells, fibrin, necrotic debris, crush artifact, or staining artifact is present as the dominant visible cellular or acellular material."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# Python 3.11, Windows or Linux x86-64
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.0+cpu
+numpy==2.4.6

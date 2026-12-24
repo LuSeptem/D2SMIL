@@ -1,0 +1,25 @@
+name: CPU tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-cpu.txt
+      - run: python -m pip install -r requirements-cpu.txt
+      - run: python -m pip install -r requirements-wsi.txt
+      - run: python -m pip check
+      - run: python main.py
+      - run: python -m unittest discover -s tests -v
